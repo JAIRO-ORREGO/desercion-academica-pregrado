@@ -1,0 +1,38 @@
+kpi,categoria,registros,valor_pct,ic95_inf_pct,ic95_sup_pct
+Participación – Modalidad,PRESENCIAL,1849,59.8,58.1,61.5
+Participación – Modalidad,VIRTUAL,705,22.8,21.4,24.3
+Participación – Modalidad,DISTANCIA,537,17.4,16.1,18.7
+Participación – Sede,TUNJA,1698,54.9,53.2,56.7
+Participación – Sede,SOGAMOSO,426,13.8,12.6,15.0
+Participación – Sede,DUITAMA,406,13.1,12.0,14.4
+Participación – Sede,OTRAS SEDES,385,12.5,11.3,13.7
+Participación – Sede,CHIQUINQUIRA,176,5.7,4.9,6.6
+Participación – Facultad,ESTUDIOS A DISTANCIA,1136,36.8,35.1,38.5
+Participación – Facultad,CIENCIAS DE LA EDUCACION,526,17.0,15.7,18.4
+Participación – Facultad,INGENIERIA,293,9.5,8.5,10.6
+Participación – Facultad,SECCIONAL DUITAMA,271,8.8,7.8,9.8
+Participación – Facultad,SECCIONAL SOGAMOSO,264,8.5,7.6,9.6
+Participación – Facultad,CIENCIAS ECONOMICAS Y ADMINISTRATIVAS,186,6.0,5.2,6.9
+Participación – Facultad,CIENCIAS,178,5.8,5.0,6.6
+Participación – Facultad,SECCIONAL CHIQUINQUIRA,80,2.6,2.1,3.2
+Participación – Facultad,CIENCIAS AGROPECUARIAS,80,2.6,2.1,3.2
+Participación – Facultad,DERECHO Y CIENCIAS SOCIALES,43,1.4,1.0,1.9
+Participación – Facultad,CIENCIAS DE LA SALUD,31,1.0,0.7,1.4
+Participación – Facultad,OTRAS,3,0.1,0.0,0.3
+Participación – Causal,130-C,1021,33.0,31.4,34.7
+Participación – Causal,130-B,880,28.5,26.9,30.1
+Participación – Causal,130-E,672,21.7,20.3,23.2
+Participación – Causal,130-D,510,16.5,15.2,17.8
+Participación – Causal,130-A,8,0.3,0.1,0.5
+Concentración en las tres facultades con más registros,ESTUDIOS A DISTANCIA + CIENCIAS DE LA EDUCACION + INGENIERIA,1955,63.2,61.5,64.9
+Participación – Programa (10 principales),TECNICA PROFESIONAL EN PROCESOS COMERCIALES Y FINANCIEROS (ESTUDIOS A DISTANCIA),305,9.9,8.9,11.0
+Participación – Programa (10 principales),TECNICA PROFESIONAL EN PROCESOS ADMINISTRATIVOS DE SALUD (ESTUDIOS A DISTANCIA),218,7.1,6.2,8.0
+Participación – Programa (10 principales),TECNOLOGIA EN OBRAS CIVILES (ESTUDIOS A DISTANCIA),194,6.3,5.5,7.2
+Participación – Programa (10 principales),LICENCIATURA EN MATEMATICAS (CIENCIAS DE LA EDUCACION),86,2.8,2.3,3.4
+Participación – Programa (10 principales),ECONOMIA (CIENCIAS ECONOMICAS Y ADMINISTRATIVAS),80,2.6,2.1,3.2
+Participación – Programa (10 principales),TECNOLOGIA EN REGENCIA DE FARMACIA (ESTUDIOS A DISTANCIA),77,2.5,2.0,3.1
+Participación – Programa (10 principales),TECNICA PROFESIONAL EN PROCESOS AGROINDUSTRIALES (ESTUDIOS A DISTANCIA),70,2.3,1.8,2.9
+Participación – Programa (10 principales),MATEMATICAS (CIENCIAS),58,1.9,1.5,2.4
+Participación – Programa (10 principales),LICENCIATURA EN EDUCACION BASICA PRIMARIA (CIENCIAS DE LA EDUCACION),53,1.7,1.3,2.2
+Participación – Programa (10 principales),INGENIERIA ELECTRONICA (SECCIONAL SOGAMOSO),53,1.7,1.3,2.2
+Concentración en los 10 programas con más registros,10 programas,1194,38.6,36.9,40.4

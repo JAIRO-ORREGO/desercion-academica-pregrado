@@ -1,0 +1,14 @@
+﻿Tabla,Frente,Recomendación,Hallazgo que la sustenta,Responsable sugerido,Prioridad
+16,Permanencia estudiantil,Priorizar el acompañamiento académico en la Facultad de Estudios a Distancia,"Participación de 36,8 % [35,1; 38,5] (Tabla 10); causal 130-B: 442 frente a 323,5 esperados; z = 9,80 (Tabla 13)",Facultad de Estudios a Distancia y Bienestar Universitario,Alta
+16,Permanencia estudiantil,Revisar el seguimiento a los estudiantes de la modalidad virtual,"Virtual en 2025-1: 151 frente a 89,5 esperados; z = 7,92 (Tabla 13)",Dirección de educación virtual,Alta
+16,Permanencia estudiantil,Enfocar las alertas tempranas en los diez programas con más registros,"Concentran el 38,6 % [36,9; 40,4] de los registros (Tabla 10)",Directores de programa,Media
+16,Permanencia estudiantil,Revisar con la Seccional Duitama el patrón de causales,"Causal 130-E: 84 frente a 59,1 esperados; z = 3,83; causal 130-B: 45 frente a 77,3 esperados; z = −4,54 (Tabla 13)",Seccional Duitama,Media
+16,Permanencia estudiantil,Indagar qué ocurrió en 2021-1 antes de usarlo como referencia,"2021-1: 606 frente a 385,9 esperados; z = 11,21 (Tabla 13)",Planeación institucional,Baja
+17,Registro de información,"Publicar el número de matriculados por periodo, facultad, sede y modalidad",La base solo contiene estudiantes que perdieron el cupo: no se pueden calcular tasas (Tabla 15),Planeación institucional,Alta
+17,Registro de información,Publicar la edad o el rango de edad en lugar de la fecha de nacimiento exacta,Fecha de nacimiento exacta en 3.372 registros y lugar de expedición del documento (Tabla 15),Responsable de datos abiertos y de protección de datos,Alta
+17,Registro de información,Agregar una columna de nivel de formación (pregrado o posgrado),281 registros de posgrado identificados solo por el nombre del programa (Tabla 15),Registro y control académico,Alta
+17,Registro de información,"Registrar el periodo con un código estandarizado (por ejemplo, 2021-1)",659 registros con etiquetas de periodo fuera del formato común (Tabla 15),Registro y control académico,Alta
+17,Registro de información,Publicar todos los periodos o una nota que explique los vacíos,2020-2 y 2021-2 sin registros de pregrado y 2020-1 con 4 (Tabla 15),Responsable de datos abiertos,Media
+17,Registro de información,"Usar listas de valores cerradas para modalidad, jornada y programa",Mayúsculas y espacios dobles en categorías y “DIURNA - NOCTURA” en 45 registros (Tabla 15),Sistemas de información,Media
+17,Registro de información,Agregar a la base la descripción de cada causal y el motivo personal de la pérdida de cupo,"Causales registradas solo como norma, artículo y literal (Tabla 15)",Vicerrectoría académica,Media
+17,Registro de información,Hacer obligatorio el estrato al momento de la matrícula,"Estrato sin información en el 10,0 % de la base original (Tabla 15)",Admisiones,Baja

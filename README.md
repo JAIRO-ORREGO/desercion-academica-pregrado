@@ -1,4 +1,4 @@
-# Deserción académica de pregrado en una institución de educación superior de Boyacá, 2020-2025
+# Deserción académica de pregrado en una institución de educación superior de Boyacá, 2020–2025
 
 Proyecto de grado de la Especialización en Analítica de Datos (CUN), curso Proyecto 2.
 Autor: Jairo Andrés Orrego Claros · Director: Andrés Felipe Solís Pino.
@@ -6,7 +6,7 @@ Autor: Jairo Andrés Orrego Claros · Director: Andrés Felipe Solís Pino.
 ## Objetivo
 
 Desarrollar un análisis de la deserción académica de pregrado (pérdida de cupo por rendimiento académico) en una
-institución de educación superior de Boyacá, en el periodo 2020-2025, mediante técnicas de analítica de datos, como
+institución de educación superior de Boyacá, en el periodo 2020–2025, mediante técnicas de analítica de datos, como
 apoyo al fortalecimiento de la gestión institucional y de las estrategias de permanencia. El estudio es descriptivo
 y sigue la metodología CRISP-DM.
 
@@ -23,15 +23,16 @@ y sigue la metodología CRISP-DM.
 
 ```
 ├── README.md
-├── notebooks/        cuadernos de Google Colab (ACA 1 y ACA 2)
+├── notebooks/        cuadernos de Google Colab (ACA 1, ACA 2 y ACA 3)
 ├── data/
 │   ├── raw/          enlace y código de descarga de la fuente
 │   └── processed/    base limpia, base del ACA 2 y modelo estrella (1 tabla de hechos + 6 dimensiones)
 ├── results/
-│   ├── tables/       tablas de resultados en CSV (ETL, diccionario, selección, pruebas, KPI, validación, calidad)
+│   ├── tables/       tablas de resultados en CSV (ETL, diccionario, selección, pruebas, KPI, IC, residuos, SUS, recomendaciones)
 │   ├── figures/      figuras del documento
 │   └── experiments.csv  una fila por corrida: fecha, cuaderno, parámetros, semilla y resultado
-├── dashboard/        tablero de Power BI (.pbix)
+├── models/           ficha técnica del tablero (model_card.md)
+├── dashboard/        tableros de Power BI (.pbix): versión del ACA 2 y versión final del ACA 3
 ├── requirements.txt  versiones de las librerías
 └── LICENSE           licencia MIT del código
 ```
@@ -42,16 +43,22 @@ Cuadernos en Google Colab (solo lectura):
 
 - ACA 1 (ETL y EDA): https://colab.research.google.com/drive/1a0DUz9_L0Y7MGKslB-zcXdlnLU2NX86T?usp=sharing
 - ACA 2 (características, pruebas, modelo dimensional y KPI): https://colab.research.google.com/drive/1IB5YbhyJ1wt5MLLVADcRSXKTF2O3xowz?usp=sharing
+- ACA 3 (intervalos de confianza, residuos, SUS y estratos): https://colab.research.google.com/drive/1o0In2WPRlpxivfRSVXk8ppeXt88OvyeW?usp=sharing
 
 1. Abrir en Google Colab el cuaderno `notebooks/Desercion_academica_ETL_EDA.ipynb` (ACA 1) y ejecutarlo completo
    (**Entorno de ejecución › Ejecutar todas**). Descarga los datos de la API y genera la base limpia.
 2. Abrir `notebooks/Desercion_academica_ACA2.ipynb` (ACA 2) y ejecutarlo completo. Lee la base limpia desde este
    repositorio (versión v0.1) y genera las tablas de `results/tables` y el modelo estrella.
-3. Abrir `dashboard/ACA2_Proyecto2_Tablero.pbix` en Power BI Desktop. El tablero usa los CSV de
+3. Abrir `notebooks/Desercion_academica_ACA3.ipynb` (ACA 3) y ejecutarlo completo. Lee la base del ACA 2 desde este
+   repositorio (versión v0.2) y genera los intervalos de confianza, los residuos ajustados y la distribución por
+   estrato. La celda del SUS pide subir el CSV de respuestas del formulario (anónimo); sus resultados ya están en
+   `results/tables/sus_*.csv`.
+4. Abrir `dashboard/ACA3_Proyecto2_Tablero.pbix` (versión final) en Power BI Desktop. El tablero usa los CSV de
    `data/processed/modelo_estrella`.
 
 La semilla está fijada en 42 (`SEMILLA = 42`), por lo que la selección de variables y los intervalos bootstrap
-se reproducen igual. Ninguna cifra del documento de grado se escribió a mano: todas salen de `results/tables`.
+se reproducen igual. Ninguna cifra del documento de grado se escribió a mano: todas salen de `results/tables`. Las figuras del tablero
+(Power BI) y los diagramas (Mermaid, en mermaid.live) se elaboraron fuera de los cuadernos; están en `results/figures`.
 
 ## Arquitectura de la solución
 
@@ -67,7 +74,7 @@ flowchart LR
 
 - **Ingeniería de características:** 6 variables derivadas; la información mutua seleccionó 6 de 9 variables
   candidatas (umbral 0,01).
-- **Pruebas de hipótesis (α = 0,05):** se rechazaron H1, H2 y H3 (p < 0,001), con asociaciones débiles
+- **Pruebas de hipótesis (α = 0,05):** se rechazaron H1, H2 y H3 (p < 0,001), con asociaciones pequeñas según Cohen (1988)
   (V de Cramér entre 0,09 y 0,14; ningún IC 95 % bootstrap incluyó el cero).
 - **KPI:** las tres facultades con más registros reúnen el 63,2 % de la pérdida de cupo (2,7 veces lo esperado con
   un reparto uniforme); los 10 programas principales, el 38,6 %.
@@ -75,6 +82,19 @@ flowchart LR
   (diferencia 0).
 - **Calidad de los datos:** 9 limitaciones documentadas; la principal es que la base no incluye el número de
   matriculados, por lo que no permite calcular tasas de deserción.
+
+## Resultados principales (ACA 3)
+
+- **Precisión de los KPI (IC 95 % de Wilson):** Estudios a Distancia 36,8 % [35,1; 38,5]; tres facultades principales
+  63,2 % [61,5; 64,9]; diez programas principales 38,6 % [36,9; 40,4].
+- **Categorías que impulsan las diferencias (residuos ajustados, |z| > 1,96):** 2021-1 en H1 (606 frente a 385,9
+  esperados; z = 11,21), Estudios a Distancia × causal 130-B en H2 (442 frente a 323,5; z = 9,80) y Virtual × 2025-1
+  en H3 (151 frente a 89,5; z = 7,92).
+- **Usabilidad del tablero (SUS, 5 participantes):** 88 puntos (DE 2,7; IC 95 % 84,6–91,4), por encima del
+  promedio de referencia de 68; 100 % de aciertos en las dos tareas. Con base en los comentarios se amplió el tamaño
+  de las letras, ejes y leyendas (versión final del tablero).
+- **Recomendaciones (objetivo específico 4):** 13 recomendaciones, 5 para la permanencia estudiantil y 8 para el
+  registro de la información (`results/tables/recomendaciones_oe4.csv`).
 
 ## Entorno de cómputo
 
@@ -90,6 +110,7 @@ flowchart LR
 |---|---|---|
 | ACA 1 | v0.1 | ETL, diccionario de datos y EDA |
 | ACA 2 | v0.2 | Ingeniería de características, pruebas de hipótesis, calidad de los datos, modelo dimensional, KPI y tablero |
+| ACA 3 | v1.0 | Intervalos de confianza, residuos ajustados, evaluación SUS, tablero final, recomendaciones y ficha técnica |
 
 ## Licencia
 

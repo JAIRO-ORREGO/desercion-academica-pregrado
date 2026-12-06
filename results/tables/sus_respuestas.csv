@@ -1,0 +1,6 @@
+rol,acierto_t1,acierto_t2,puntaje_sus,item_8_contradictorio,puntaje_sus_sensibilidad,comentario
+Estudiante de posgrado,1,1,85.0,No,85.0,El diseño puede mejorar un poco.
+Estudiante de posgrado,1,1,90.0,Sí,100.0,un poco más grande las letras y los números
+Otro,1,1,85.0,Sí,95.0,las leyendas ser un poco mas visibles
+Docente,1,1,90.0,Sí,100.0,"De pronto no del tablero pero si de las preguntas para la prueba, pueden generar confusion."
+Estudiante de posgrado,1,1,90.0,Sí,100.0,"El tablero es fácil de usar, los filtros están claros pero las preguntas de la encuesta estuvieron confusas."
