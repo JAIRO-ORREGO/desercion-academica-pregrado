@@ -644,3 +644,5 @@ yfinance==0.2.66
 zict==3.0.0
 zipp==4.1.2
 zstandard==0.25.0
+# stepmix: se instala en la celda 7 del cuaderno del ACA 3 con pip (versión no fijada)
+stepmix
