@@ -1,0 +1,7 @@
+escenario,prueba,n,chi2,gl,p_valor,v_cramer,significativa_0.05
+Original (sin 2020-1),H1 conteos (bondad de ajuste),3087,178.73,7,3.6058880903035545e-35,0.091,True
+Original (sin 2020-1),H1 tasas (pérdidas vs. matriculados),226654,175.69,7,1.5825177979841406e-34,0.028,True
+Original (sin 2020-1),H3 periodo × modalidad,3087,94.81,14,4.6517228505136454e-14,0.124,True
+Sensibilidad (sin 2020-1 ni 2021-1),H1 conteos (bondad de ajuste),2481,38.35,6,9.603049182053021e-07,0.051,True
+Sensibilidad (sin 2020-1 ni 2021-1),H1 tasas (pérdidas vs. matriculados),198472,29.18,6,5.617396213438108e-05,0.012,True
+Sensibilidad (sin 2020-1 ni 2021-1),H3 periodo × modalidad,2481,58.3,12,4.6009295793821964e-08,0.108,True
