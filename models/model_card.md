@@ -19,7 +19,9 @@ producto analítico entregado, el tablero de control en Power BI.
 
 ## Usos no previstos
 
-- Calcular tasas de deserción: la base no incluye el número de matriculados.
+- Mostrar tasas de deserción: el tablero trabaja con conteos y proporciones. Las tasas por cada 1.000 matriculados
+  se calcularon en el cuaderno del ACA 3, cruzando la base con las bases de matrícula de la institución
+  (`results/tables/tasas_*.csv`).
 - Explicar causas o predecir qué estudiante perderá el cupo: el estudio es descriptivo.
 - Identificar personas: la base no contiene nombres ni documentos.
 
@@ -43,7 +45,8 @@ resultados en `results/tables/kpi_resultados.csv`, `kpi_referencias.csv` y `kpi_
 
 ## Limitaciones
 
-- Solo registra estudiantes que perdieron el cupo; no hay matriculados ni retiros voluntarios.
+- Solo registra estudiantes que perdieron el cupo; no hay matriculados (las tasas exigieron cruzar bases) ni retiros
+  voluntarios.
 - Las asociaciones encontradas fueron pequeñas (V de Cramér entre 0,09 y 0,14).
 - La prueba SUS tuvo 5 participantes, no moderada en su mayoría, sin directivos de la institución; el ítem 8 mostró
   respuestas contradictorias (análisis de sensibilidad: 96 puntos).
