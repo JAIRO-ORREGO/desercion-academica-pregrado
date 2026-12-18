@@ -101,7 +101,7 @@ flowchart LR
 - **Recomendaciones (objetivo específico 4):** 13 recomendaciones, 5 para la permanencia estudiantil y 8 para el
   registro de la información (`results/tables/recomendaciones_oe4.csv`).
 
-## Resultados de las recomendaciones del director (v1.1)
+## Resultados de las recomendaciones del director
 
 - **Tasas por cada 1.000 matriculados:** tasa global 12,15; 2021-1 = 21,50 [19,87; 23,26] (1,77 veces la global);
   Estudios a Distancia 28,01 (2,24 veces la global de 2022-1 a 2025-1); Virtual en 2025-1 = 38,68 (1,56 veces la de
@@ -128,8 +128,7 @@ flowchart LR
 |---|---|---|
 | ACA 1 | v0.1 | ETL, diccionario de datos y EDA |
 | ACA 2 | v0.2 | Ingeniería de características, pruebas de hipótesis, calidad de los datos, modelo dimensional, KPI y tablero |
-| ACA 3 | v1.0 | Intervalos de confianza, residuos ajustados, evaluación SUS, tablero final, recomendaciones y ficha técnica |
-| ACA 3 | v1.1 | Recomendaciones del director: tasas por 1.000 matriculados, regresión multinomial, clases latentes, sensibilidad y concentración |
+| ACA 3 | v1.0 | Intervalos de confianza, residuos ajustados, evaluación SUS, tablero final, recomendaciones del objetivo 4, ficha técnica y recomendaciones del director (tasas por 1.000 matriculados, regresión multinomial, clases latentes, sensibilidad y concentración) |
 
 ## Licencia
 
